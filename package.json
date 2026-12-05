@@ -1,0 +1,12 @@
+{
+  "name": "keymaster-domain-protocol",
+  "packageManager": "pnpm@11.5.1",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@adraffy/ens-normalize": "1.11.1",
+    "@noble/curves": "2.2.0",
+    "@noble/hashes": "2.2.0"
+  }
+}
